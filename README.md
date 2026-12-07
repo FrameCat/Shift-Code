@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Assets/Icon Images/banner.png" width="100%">
+<img src="Assets/Icon Images/Baner.jpg" width="100%">
 
 # SHIFT
 ### My First Game
@@ -11,7 +11,7 @@
 
 <br>
 
-<img src="Assets/Icon Images/FrameCat.png" width="90">
+<img src="Assets/Icon Images/Logo.png" width="90">
 
 **Developed by FrameCat**
 

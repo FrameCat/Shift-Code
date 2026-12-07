@@ -1,12 +1,19 @@
 <div align="center">
 
+<img src="Assets/Icon Images/banner.png" width="100%">
+
 # SHIFT
+### My First Game
 
-### My first Game
+<img src="Assets/Icon Images/Icon.png" width="180">
 
-![Game Logo](Screenshots/banner.png)
+[Play](TU_ENLACE_ITCH_IO) · [Download](#download) · [Report a Bug](TU_ENLACE_ISSUES)
 
-[Play](TU_ENLACE_ITCH_IO) · [Download](#Download) · [Report a Bug](TU_ENLACE_ISSUES)
+<br>
+
+<img src="Assets/Icon Images/FrameCat.png" width="90">
+
+**Developed by FrameCat**
 
 </div>
 
@@ -22,13 +29,13 @@ Shift is my first video game prototype, it's a pretty minimalist project that co
 
 <div align="center">
 
-| [Descripción de la imagen 1] | [Descripción de la imagen 2] |
+|  |  |
 |:---:|:---:|
-| ![Screenshot 1](Assets/Icon%20Images/Icon.png) | ![Assets/Icon%20Images/Icon.png) |
+| ![Screenshot 1](Assets/Icon%20Images/Bonus%203.png)
 
-| [Descripción de la imagen 3] | [Descripción de la imagen 4] |
+|  |  |
 |:---:|:---:|
-| ![Screenshot 3](Screenshots/screenshot3.png) | ![Screenshot 4](Screenshots/screenshot4.png) |
+| ![Screenshot 3](Assets/Icon%20Images/Bonus%201.png) | ![Screenshot 4](Assets/Icon%20Images/Bonus%202.png) |
 
 </div>
 

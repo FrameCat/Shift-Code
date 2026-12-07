@@ -1,17 +1,14 @@
 <div align="center">
 
-<img src="Assets/Icon Images/Baner.jpg" width="100%">
+<img src="Assets/Icon Images/Banner.png" width="100%">
 
 # SHIFT
-### My First Game
 
-<img src="Assets/Icon Images/Icon.png" width="180">
+<img src="Assets/Icon Images/Icon.png" width="400">
 
-[Play](TU_ENLACE_ITCH_IO) · [Download](#download) · [Report a Bug](TU_ENLACE_ISSUES)
+[Play](TU_ENLACE_ITCH_IO) · [Download](#download) · [Report a Bug](https://github.com/FrameCat/Shift-Code/issues)
 
 <br>
-
-<img src="Assets/Icon Images/Logo.png" width="90">
 
 **Developed by FrameCat**
 
@@ -97,6 +94,16 @@ Any version of Unity from the last 5 years should be able to run it without any 
 4. Locate the downloaded project folder.
 5. Open it with the required Unity version.
 
+## Report a Bug
+
+Found a bug while playing SHIFT?
+
+Please [open an issue](https://github.com/FrameCat/Shift-Code/issues/new) and describe:
+- What happened?
+- What did you expect to happen?
+- Steps to reproduce the bug.
+- Screenshots or videos, if possible.
+
 
 ## License
 
@@ -105,11 +112,25 @@ Any version of Unity from the last 5 years should be able to run it without any 
 All the content in this repository is free to use in whatever way you find most convenient without any restrictions.
 
 ## About Me
-I would describe myself as passionate about video games and programming in general. I have always been fascinated by computers and technology, and recently I decided to seriously start developing projects. I hope your support by just reading this motivates me a lot to continue on this path, so thank you very much!
+<table>
+  <tr>
+    <td width="75%" valign="middle" align="left">
+      <p>
+        I would describe myself as passionate about video games and programming in general. I have always been fascinated by computers and technology, and recently I decided to seriously start developing projects.
+      </p>
+      <p>
+        I hope your support by just reading this motivates me a lot to continue on this path, so thank you very much!
+      </p>
+    </td>
+    <td width="25%" align="center" valign="middle">
+      <img src="Assets/Icon%20Images/Logo.png" width="150" alt="FrameCat Logo">
+    </td>
+  </tr>
+</table>
 
 ## Contact
 
-- **Developer:** FrameCat.
+- **Developer:** FrameCat
 - **GitHub:** https://github.com/FrameCat
 - **Email:** framecatgames@gmail.com
 - **Web:** https://framecat.github.io/

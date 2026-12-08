@@ -6,7 +6,7 @@
 
 <img src="Assets/Icon Images/Icon.png" width="400">
 
-[Play](TU_ENLACE_ITCH_IO) · [Download](#download) · [Report a Bug](https://github.com/FrameCat/Shift-Code/issues)
+[Play](https://framecatgames.itch.io/shift) · [Download](#download) · [Report a Bug](https://github.com/FrameCat/Shift-Code/issues)
 
 <br>
 
